@@ -2,14 +2,16 @@
 
 <img src="../assets/divider.svg" width="100%" />
 
+<img src="../assets/galaxy/h-prompts.svg" width="100%" alt="20 prompts vidéo" />
+
 # 🎬 20 prompts vidéo pour Claude
 
 **Copie un prompt, remplace ce qui est entre `[crochets]`, colle-le dans Claude Code : il te code la vidéo et te la rend en MP4.**
 
-<a href="https://varhex.com"><img src="https://img.shields.io/badge/par-%C8%A4rk-FF1E1E?style=for-the-badge&labelColor=0a0a0c" /></a>
-<img src="https://img.shields.io/badge/prompts-20-FF1E1E?style=for-the-badge&labelColor=0a0a0c" />
-<img src="https://img.shields.io/badge/moteur-Remotion-FF1E1E?style=for-the-badge&labelColor=0a0a0c" />
-<a href="https://discord.gg/4qRhB4c5me"><img src="https://img.shields.io/badge/aide-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0c" /></a>
+<a href="https://varhex.com"><img src="https://img.shields.io/badge/par-%C8%A4rk-FF8A5B?style=for-the-badge&labelColor=0a0a0c" /></a>
+<img src="https://img.shields.io/badge/prompts-20-FF5C8A?style=for-the-badge&labelColor=0a0a0c" />
+<img src="https://img.shields.io/badge/moteur-Remotion-C55CF2?style=for-the-badge&labelColor=0a0a0c" />
+<a href="https://discord.gg/4qRhB4c5me"><img src="https://img.shields.io/badge/aide-Discord-5B8CFF?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0c" /></a>
 
 </div>
 
@@ -48,7 +50,7 @@
 Crée une vidéo avec Remotion (React + TypeScript) dans ce dossier. Installe ce qu'il faut, puis rends le MP4 dans out/intro-neon.mp4.
 
 Format : 1920x1080, 30 fps, 8 secondes.
-Couleurs : fond #0A0A0C, néon [#FF1E1E], texte secondaire #9A9AA4.
+Couleurs : fond #0A0A0C, néon [#7B6CFF], texte secondaire #9A9AA4.
 
 Scènes :
 1. 0–1,5 s : écran noir, une grille rouge très discrète apparaît en fondu.
@@ -71,7 +73,7 @@ Contraintes : animations avec spring() et interpolate(), pas de librairie d'anim
 Crée une vidéo Remotion (React + TypeScript), rendu final dans out/promo-site.mp4.
 
 Format : 1920x1080, 30 fps, 20 secondes.
-Site présenté : [NOM DU SITE] — [URL]. Couleur principale : [#FF1E1E]. Fond : #0A0A0C.
+Site présenté : [NOM DU SITE] — [URL]. Couleur principale : [#FF8A5B]. Fond : #0A0A0C.
 
 Mets ces captures dans public/ : [capture-accueil.png], [capture-page2.png], [capture-mobile.png]. Si elles n'existent pas, dessine des maquettes simples en CSS à la place.
 
@@ -96,7 +98,7 @@ Scènes :
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/demo-app.mp4.
 
 Format : 1080x1920 (vertical), 30 fps, 15 secondes.
-App : [NOM DE L'APP], elle sert à [CE QUE FAIT L'APP EN UNE PHRASE]. Couleur : [#FF1E1E], fond #0A0A0C.
+App : [NOM DE L'APP], elle sert à [CE QUE FAIT L'APP EN UNE PHRASE]. Couleur : [#FF5C8A], fond #0A0A0C.
 
 Dessine un téléphone en CSS (coins arrondis, encoche). Dans l'écran, recrée 3 écrans de l'app en CSS : [ÉCRAN 1 : accueil avec ...], [ÉCRAN 2 : ...], [ÉCRAN 3 : ...].
 
@@ -128,7 +130,7 @@ Déroulé :
 1. 0–3 s : l'interface apparaît, le salon "#[NOM DU SALON]" est sélectionné.
 2. 3–7 s : un membre "[PSEUDO]" tape la commande "[/commande argument]" caractère par caractère, puis l'envoie.
 3. 7–9 s : indicateur "[NOM DU BOT] est en train d'écrire…".
-4. 9–15 s : le bot répond avec un embed (bordure gauche [#FF1E1E], titre "[TITRE DE LA RÉPONSE]", texte "[DÉTAIL]", deux boutons "[BOUTON 1]" et "[BOUTON 2]"). Un curseur clique sur le premier bouton.
+4. 9–15 s : le bot répond avec un embed (bordure gauche [#C55CF2], titre "[TITRE DE LA RÉPONSE]", texte "[DÉTAIL]", deux boutons "[BOUTON 1]" et "[BOUTON 2]"). Un curseur clique sur le premier bouton.
 5. 15–20 s : zoom sur l'embed, puis carton final "[NOM DU BOT] — ajoute-le sur ton serveur".
 
 Le texte tapé doit avoir une vitesse irrégulière, comme une vraie frappe.
@@ -149,7 +151,7 @@ Format : 1920x1080, 30 fps, 10 secondes. Fond noir, police monospace.
 
 Déroulé :
 1. 0–3 s : un terminal affiche des lignes qui défilent vite : "> scan --target [TON-DOMAINE]", "ports...", "headers...", "ssl...". Chaque ligne finit par "OK" en vert #2EE66B.
-2. 3–6 s : gros texte "[ACCESS GRANTED]" au centre avec un effet glitch : trois couches (cyan #00E5FF, rouge [#FF1E1E], blanc) décalées de quelques pixels, des bandes horizontales qui découpent le texte toutes les 4 à 6 images, et des scanlines.
+2. 3–6 s : gros texte "[ACCESS GRANTED]" au centre avec un effet glitch : trois couches (cyan #00E5FF, rouge [#7B6CFF], blanc) décalées de quelques pixels, des bandes horizontales qui découpent le texte toutes les 4 à 6 images, et des scanlines.
 3. 6–8 s : le glitch se calme, un cadenas dessiné en SVG se ferme.
 4. 8–10 s : "[TON NOM] — [audit de sécurité / protection de ton site]" et ton URL.
 
@@ -167,7 +169,7 @@ Le glitch doit être déterministe (utilise random() de Remotion avec une seed),
 ```text
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/typo.mp4.
 
-Format : 1920x1080, 30 fps, 12 secondes. Fond #0A0A0C, texte blanc, accent [#FF1E1E].
+Format : 1920x1080, 30 fps, 12 secondes. Fond #0A0A0C, texte blanc, accent [#FF8A5B].
 Police : [Inter / Archivo Black / autre Google Font], chargée avec @remotion/google-fonts.
 
 Texte, une ligne à la fois :
@@ -218,7 +220,7 @@ Dessine tout en SVG ou en CSS, sans image externe.
 ```text
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/avis.mp4.
 
-Format : 1920x1080, 30 fps, 12 secondes. Fond #0A0A0C, carte #121216, accent [#FF1E1E].
+Format : 1920x1080, 30 fps, 12 secondes. Fond #0A0A0C, carte #121216, accent [#FF5C8A].
 
 Avis (garde le texte exact, ne le reformule pas) :
 "[COLLE ICI L'AVIS DU CLIENT]"
@@ -245,7 +247,7 @@ Si l'avis est long, réduis la taille du texte pour qu'il tienne en 4 lignes max
 ```text
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/chiffres.mp4.
 
-Format : 1920x1080, 30 fps, 15 secondes. Fond #0A0A0C, accent [#FF1E1E].
+Format : 1920x1080, 30 fps, 15 secondes. Fond #0A0A0C, accent [#C55CF2].
 
 Chiffres (uniquement ceux-là, n'en invente pas) :
 - [+120 %] — [de visites en 3 mois]
@@ -278,7 +280,7 @@ Mets dans public/ : [avant.png] (ancien site) et [apres.png] (nouveau site), mê
 
 Déroulé :
 1. 0–2 s : l'image "avant" seule, étiquette "AVANT" en haut à gauche.
-2. 2–8 s : une ligne verticale blanche avec une poignée ronde glisse de gauche à droite et révèle "après" (clip-path). Elle s'arrête au milieu, repart un peu en arrière, puis va jusqu'au bout. Étiquette "APRÈS" en [#FF1E1E].
+2. 2–8 s : une ligne verticale blanche avec une poignée ronde glisse de gauche à droite et révèle "après" (clip-path). Elle s'arrête au milieu, repart un peu en arrière, puis va jusqu'au bout. Étiquette "APRÈS" en [#7B6CFF].
 3. 8–12 s : l'image "après" en plein écran avec un léger zoom, puis "[NOM DU CLIENT] — refonte par [TON NOM]".
 
 Le mouvement de la poignée doit ressembler à quelqu'un qui la tire à la main (accélérations et ralentissements), pas à un glissement linéaire.
@@ -296,7 +298,7 @@ Le mouvement de la poignée doit ressembler à quelqu'un qui la tire à la main 
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/story.mp4.
 
 Format : 1080x1920, 30 fps, 15 secondes (3 slides de 5 s).
-Compte : [@TONCOMPTE]. Couleur : [#FF1E1E].
+Compte : [@TONCOMPTE]. Couleur : [#FF8A5B].
 
 Recrée l'interface d'une story : barres de progression en haut qui se remplissent, photo de profil ronde et nom du compte.
 
@@ -320,7 +322,7 @@ Laisse 250 px de marge en haut et en bas pour que rien ne passe sous l'interface
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/intro-yt.mp4, plus une version avec fond transparent en out/intro-yt.mov (codec ProRes 4444).
 
 Format : 1920x1080, 30 fps, 6 secondes.
-Chaîne : [NOM DE LA CHAÎNE], phrase : "[CE QU'ON TROUVE SUR LA CHAÎNE]". Couleur : [#FF1E1E].
+Chaîne : [NOM DE LA CHAÎNE], phrase : "[CE QU'ON TROUVE SUR LA CHAÎNE]". Couleur : [#FF5C8A].
 
 Déroulé :
 1. 0–1,5 s : un cercle avec l'initiale "[Z]" se dessine (stroke-dashoffset) puis se remplit.
@@ -355,7 +357,7 @@ $ [COMMANDE 3]
 
 Rendu :
 - Une fenêtre de terminal macOS en CSS (3 points, titre "[zsh — ~/projet]"), fond #0D0D10, police JetBrains Mono via @remotion/google-fonts.
-- Les commandes se tapent à vitesse humaine, les sorties apparaissent d'un coup. Les lignes qui commencent par ✔ sont en vert, les erreurs en [#FF1E1E].
+- Les commandes se tapent à vitesse humaine, les sorties apparaissent d'un coup. Les lignes qui commencent par ✔ sont en vert, les erreurs en [#C55CF2].
 - Curseur bloc qui clignote.
 - Une barre de progression pour la dernière commande.
 - En bas à droite, une étiquette qui indique l'étape : "Étape 1/3", etc.
@@ -396,7 +398,7 @@ N'invente pas de prix ni de caractéristiques techniques.
 ```text
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/methode.mp4.
 
-Format : 1920x1080, 30 fps, 15 secondes. Fond #0A0A0C, accent [#FF1E1E].
+Format : 1920x1080, 30 fps, 15 secondes. Fond #0A0A0C, accent [#7B6CFF].
 
 Étapes :
 01 — [On discute] — [ton idée, tes objectifs, ton budget]
@@ -475,7 +477,7 @@ Rends les particules dans un seul <canvas>, pas en éléments DOM, pour que le r
 ```text
 Crée une vidéo Remotion (React + TypeScript), rendu dans out/offres.mp4.
 
-Format : 1920x1080, 30 fps, 15 secondes. Fond #0A0A0C, cartes #121216, accent [#FF1E1E].
+Format : 1920x1080, 30 fps, 15 secondes. Fond #0A0A0C, cartes #121216, accent [#FF8A5B].
 
 Offres (texte exact, n'ajoute rien) :
 1. [Vitrine] — [prix ou "Sur devis"] — [point 1] / [point 2] / [point 3]
